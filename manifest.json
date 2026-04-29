@@ -1,0 +1,32 @@
+{
+  "name": "Düktil Boru Basınç Kaybı Hesaplayıcı",
+  "short_name": "Basınç Kaybı",
+  "description": "Hazen-Williams formülü ile düktil demir boru hattı yük kaybı hesabı, çap önerisi ve yerel kayıplar.",
+  "start_url": "./hesaplayici.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1e3c72",
+  "background_color": "#1e3c72",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

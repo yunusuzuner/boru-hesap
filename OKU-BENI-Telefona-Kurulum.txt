@@ -1,0 +1,70 @@
+═══════════════════════════════════════════════════════════════
+  DÜKTİL BORU BASINÇ KAYBI HESAPLAYICI — TELEFONA KURULUM
+═══════════════════════════════════════════════════════════════
+
+Bu klasördeki dosyalar:
+  • hesaplayici.html        → Ana uygulama
+  • manifest.json           → PWA tanımı (uygulama bilgileri)
+  • service-worker.js       → Offline çalışma
+  • icon-192.png            → İkon (küçük)
+  • icon-512.png            → İkon (büyük)
+  • icon-maskable-512.png   → Android için yuvarlak/kare ikon
+
+═══════════════════════════════════════════════════════════════
+  TELEFONDA UYGULAMA GİBİ KULLANMA — 3 SEÇENEK
+═══════════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────
+🟢 SEÇENEK A — EN HIZLI: GitHub Pages ile yayınla (5 dakika)
+────────────────────────────────────────────────────────────
+  1. github.com'a giriş yap (yoksa ücretsiz hesap aç)
+  2. Yeni repo aç: "boru-hesap" (Public)
+  3. "Add file → Upload files" ile bu klasördeki TÜM dosyaları yükle
+  4. Settings → Pages → Source: "main" / root → Save
+  5. 1-2 dakika sonra şu adres yayında olur:
+       https://KULLANICI-ADIN.github.io/boru-hesap/hesaplayici.html
+  6. Telefonunda Chrome'da bu adresi aç
+  7. Sağ üstteki ⋮ menü → "Ana ekrana ekle"
+  8. Bitti — telefon masaüstünde simge olarak görünür,
+     uygulama gibi açılır, internet olmadan da çalışır.
+
+────────────────────────────────────────────────────────────
+🔵 SEÇENEK B — GERÇEK APK ÜRETMEK (PWA Builder, ücretsiz)
+────────────────────────────────────────────────────────────
+  Önce Seçenek A'daki adımlarla siteyi yayınla. Sonra:
+
+  1. https://www.pwabuilder.com adresine gir
+  2. URL kutusuna sitenin adresini yapıştır (örn:
+     https://KULLANICI-ADIN.github.io/boru-hesap/hesaplayici.html)
+  3. "Start" → "Package for stores" → "Android"
+  4. "Generate" → birkaç saniye içinde .apk indirir
+  5. APK'yı telefona kopyala (e-posta, USB, Drive vb.)
+  6. Telefonda "Bilinmeyen kaynaklardan kuruluma izin ver"
+     ayarını aç ve APK'ya dokun → kurulur.
+
+────────────────────────────────────────────────────────────
+🟡 SEÇENEK C — EN BASİT: Dosyayı doğrudan telefona kopyala
+────────────────────────────────────────────────────────────
+  1. Bu klasörün TAMAMINI telefona kopyala (USB / Drive / E-posta)
+  2. Telefonda dosya yöneticisinden hesaplayici.html dosyasını
+     Chrome ile aç
+  3. ⋮ → "Ana ekrana ekle"
+  Not: Bu yöntemde service worker çalışmaz (offline cache yok)
+       ama uygulama yine de internet olmadan çalışır çünkü
+       her şey tek HTML içinde.
+
+═══════════════════════════════════════════════════════════════
+  KISA YORUM
+═══════════════════════════════════════════════════════════════
+PWA (Seçenek A) %95 oranında "uygulama gibi" davranır:
+  ✓ Masaüstünde simge
+  ✓ Tam ekran (tarayıcı çubuğu görünmez)
+  ✓ Offline çalışır
+  ✓ Anında güncellenir (yeniden yayınlamak yeterli)
+  ✓ Play Store onayı gerekmez
+
+APK (Seçenek B) sadece şu durumlarda gerekli:
+  ✓ Play Store'a yüklemek istiyorsan
+  ✓ Şirket içi MDM ile dağıtmak gerekiyorsa
+
+═══════════════════════════════════════════════════════════════
